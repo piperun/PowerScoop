@@ -1,20 +1,20 @@
 {
-    "version": "1.4.0",
+    "version": "1.5.0",
     "description": "Cross-platform tree CLI implemented in Rust.",
     "homepage": "https://peteretelej.github.io/tree/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/peteretelej/tree/releases/download/v1.4.0/tree-v1.4.0-Windows-64bit.zip",
-            "hash": "2b28eab3943df307ef58954972c87764461b4edd759feb33cd60c24ab71822af"
+            "url": "https://github.com/peteretelej/tree/releases/download/v1.5.0/tree-v1.5.0-Windows-64bit.zip",
+            "hash": "779c06fdcca4f92a798caf4e598f960b23b2784c30ddf180f079eb4b137394ef"
         },
         "32bit": {
-            "url": "https://github.com/peteretelej/tree/releases/download/v1.4.0/tree-v1.4.0-Windows-32bit.zip",
-            "hash": "29dcc61df12a5e9e2848cdf0e55a37d96091131240904103beac252d65459578"
+            "url": "https://github.com/peteretelej/tree/releases/download/v1.5.0/tree-v1.5.0-Windows-32bit.zip",
+            "hash": "cd294a282809453ef53bd25287c5036654a391a7323b19e77f8d86bf871e92a3"
         },
         "arm64": {
-            "url": "https://github.com/peteretelej/tree/releases/download/v1.4.0/tree-v1.4.0-Windows-arm64.zip",
-            "hash": "f90a9a77f774f7144b2a97e7e0b974d42cfc0c848666e1320a63e66aba7c9b8f"
+            "url": "https://github.com/peteretelej/tree/releases/download/v1.5.0/tree-v1.5.0-Windows-arm64.zip",
+            "hash": "6b3ad6b2da59be2c9b8179a2d2543fe266aee2c27ee13049243d7fbcaf37b0a0"
         }
     },
     "bin": "tree.exe",
