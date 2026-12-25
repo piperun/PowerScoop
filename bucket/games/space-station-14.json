@@ -1,0 +1,35 @@
+{
+    "version": "0.40.4",
+    "description": "Space Station 14 multiplayer game launcher",
+    "homepage": "https://spacestation14.com/",
+    "license": "MIT",
+    "depends": "extras/vcredist2022",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/space-wizards/SS14.Launcher/releases/download/v0.40.4/SS14.Launcher_Windows.zip",
+            "hash": "b446393d24c25a421bac1d2a4e56c2d6a5ade9d4a3bec1571e0b6077bf727fdf"
+        }
+    },
+    "bin": [
+        [
+            "Space Station 14 Launcher.exe",
+            "ss14"
+        ]
+    ],
+    "shortcuts": [
+        [
+            "Space Station 14 Launcher.exe",
+            "Space Station 14"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/space-wizards/SS14.Launcher"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/space-wizards/SS14.Launcher/releases/download/v$version/SS14.Launcher_Windows.zip"
+            }
+        }
+    }
+}
