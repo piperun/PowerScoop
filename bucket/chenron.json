@@ -1,12 +1,12 @@
 {
-    "version": "1.17.2",
+    "version": "1.18.0",
     "description": "Chenron",
     "homepage": "https://github.com/piperun/chenron",
     "license": "AGPL-3.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/piperun/chenron/releases/download/v1.17.2/chenron-1.17.2-windows-x64.zip",
-            "hash": "c3d446a607040cd17f3be42584b428e9d6dab29d41893acc06355ea46a0dfabb"
+            "url": "https://github.com/piperun/chenron/releases/download/v1.18.0/chenron-1.18.0-windows-x64.zip",
+            "hash": "7ffc0b60f5baf42323167f7a2b40ce4733bfa3c645f9ff3c8c57a2948a004860"
         }
     },
     "bin": "chenron.exe",
