@@ -1,13 +1,13 @@
 {
-    "version": "2.8.6",
+    "version": "2.8.7",
     "description": "DAR (Disk ARchive) - command-line backup and archiving tool",
     "homepage": "https://dar.linux.free.fr/",
     "license": "GPL-2.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://sourceforge.net/projects/dar/files/dar/2.8.6/dar64-2.8.6-win64.zip/download#/dar64-2.8.6-win64.zip",
-            "hash": "1967c4edf097d7ba989cd0112cda8749312ea9a548705aad482a05a5cb5f660d",
-            "extract_dir": "dar64-2.8.6-win64"
+            "url": "https://sourceforge.net/projects/dar/files/dar/2.8.7/dar64-2.8.7-win64.zip/download#/dar64-2.8.7-win64.zip",
+            "hash": "d185329f82e9da794d231209e7855edf0db6fbe3fc155678354fffc52e098c0b",
+            "extract_dir": "dar64-2.8.7-win64"
         }
     },
     "bin": "bin\\dar.exe",
